@@ -1,0 +1,12 @@
+[project]
+name = "statussprout"
+version = "0.1.0"
+description = "A private, local-first uptime monitor for websites and public APIs"
+requires-python = ">=3.11"
+license = { file = "LICENSE" }
+readme = "README.md"
+authors = [{ name = "StatusSprout contributors" }]
+keywords = ["uptime-monitoring", "website-monitoring", "api-monitoring", "self-hosted", "local-first", "privacy"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
